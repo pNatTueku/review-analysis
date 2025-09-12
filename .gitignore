@@ -1,0 +1,14 @@
+# Ignore DS_Store
+.DS_Store
+
+# Ignore data folder
+data/
+
+# Ignore csv files
+*.csv
+
+# Ingore virtual env folder
+venv/
+
+# Ignore environment variable file/Secret
+.env
